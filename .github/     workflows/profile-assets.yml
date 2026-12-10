@@ -1,5 +1,6 @@
 name: Generate GitHub Profile Assets
 
+
 on: schedule:
 
 - cron: "0 0 * * *"
