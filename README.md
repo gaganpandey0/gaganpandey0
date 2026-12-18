@@ -1,98 +1,82 @@
-👋 Hi, I'm Gagan Pandey
+<div align="center">
 
-<h3 align="center">Full Stack Developer | .NET | Angular | AI Enthusiast</h3>
+# Hey, I'm Gagan Pandey.
 
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=39D353&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Building+Scalable+Web+Applications;Angular+%7C+C%23+%7C+.NET;Exploring+AI-Powered+Development;Code.+Build.+Learn.+Repeat." alt="Animated developer introduction" />
-</p>
+**Software Engineer · Backend & Full-Stack Development**
 
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=gaganpandey0&style=for-the-badge&color=39D353&label=PROFILE+VIEWS" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/gaganpandey0?style=for-the-badge&logo=github&color=39D353&label=Followers" alt="GitHub followers" />
-</p>
+I build reliable software, optimize systems, and automate development workflows.
 
-👨‍💻 About Me
+[Portfolio](https://portfolio-1-ma7h.onrender.com) · [LinkedIn](https://www.linkedin.com/in/gaganpandey/) · [LeetCode](https://leetcode.com/u/prathampandey_1005/) · [Email](mailto:gaganpandey003@gmail.com)
 
-I'm a passionate Full Stack Developer who enjoys building scalable, efficient, and user-friendly applications.
+</div>
 
-💻 Backend development using C# and .NET Core Web API.
-🌐 Frontend development using Angular, JavaScript, HTML and CSS.
-⚛️ Exploring React and modern frontend technologies.
-🗄️ Working with MySQL, PostgreSQL and SQL.
-🚀 Exploring Node.js and Express.js.
-🤖 Interested in AI integration and AI-powered applications.
-🧠 Focused on clean code, SOLID principles and software architecture.
-📚 Always learning, experimenting and improving.
-"Great software is built with curiosity, consistency, and clean code."
-⚡ Tech Stack
-Languages
+## About me
 
-<p>
-<img src="https://skillicons.dev/icons?i=cs,js,ts,html,css" alt="C sharp, JavaScript, TypeScript, HTML and CSS" />
-</p>
+I'm a Junior Software Engineer at Virim Infotech, based in Indore, India. I work across backend engineering, full-stack development, database optimization, cloud integrations and developer infrastructure.
 
-Frontend
+- B.Tech in Information Technology — Acropolis Institute of Technology and Research (2022–2026).
+- Interested in system design, software architecture, automation and building useful products.
 
-<p>
-<img src="https://skillicons.dev/icons?i=angular,react,html,css" alt="Angular, React, HTML and CSS" />
-</p>
+## Engineering impact
 
-Backend
+| 100+ | 100K+ | ~150 |
+| :---: | :---: | :---: |
+| REST APIs developed | Records handled with cursor pagination | Repositories managed |
+| **~65** | **~100** | **200** |
+| Developers supported | Repositories migrated | LeetCode problems solved |
 
-<p>
-<img src="https://skillicons.dev/icons?i=dotnet,nodejs,express" alt=".NET, Node.js and Express" />
-</p>
+## Technical toolkit
 
-Databases
+| Area | Technologies |
+| --- | --- |
+| Languages | C#, JavaScript, TypeScript, SQL |
+| Frontend | React, Angular, React Native, Tailwind CSS |
+| Backend | ASP.NET Core, .NET, Node.js, Express.js, REST APIs, Socket.IO |
+| Data | PostgreSQL, SQL Server, MongoDB, MySQL, EF Core, Dapper |
+| Cloud & DevOps | AWS, Azure, Docker, Git, GitHub Actions, SonarQube, Linux |
+| Background processing | Hangfire, Quartz.NET, ETL pipelines |
+| Engineering | Clean Architecture, RBAC, JWT, database optimization |
+| Testing & tools | Postman, Swagger, Jasmine, Karma |
 
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres" alt="MySQL and PostgreSQL" />
-</p>
+## Professional experience
 
-Tools & Platforms
+**Junior Software Engineer — Virim Infotech**  
+October 2025 – Present
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,postman" alt="Git, GitHub, VS Code, Visual Studio and Postman" />
-</p>
+- **Strive 2.0:** Implemented cursor-based pagination for large datasets, reducing response times from approximately 5–6 seconds to 1–2 seconds; contributed to authorization and claims workflows.
+- **HomeGuard:** Worked on AWS, Azure and GitHub integrations, compliance checks and background synchronization.
+- **ConstructOps:** Developed scheduled ETL pipelines using Quartz.NET.
+- **PMS:** Contributed to project management functionality, AI integrations and background services.
+- **Developer infrastructure:** Managed GitHub organization repositories, access permissions, migrations, CI/CD workflows and code quality integrations.
 
-📊 GitHub Statistics
+## Selected projects
 
-<p align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="./assets/cards.dark.svg" />
-<img src="./assets/cards.light.svg" width="100%" alt="GitHub overview, language statistics, contributions and activity cards" />
-</picture>
-</p>
+| Project | Overview | Stack |
+| --- | --- | --- |
+| Happy Home Rental Service | Independently developed brokerage management platform with property matchmaking, leads, visits and commission tracking. | MERN |
+| EduVed | Educational resource platform with Google Drive, Razorpay and real-time communication integrations. | MERN, Socket.IO |
+| Attendify | Attendance management application with JWT authentication and Excel report exports. | MERN, XLSX |
+| GP Studio | Dynamic developer portfolio with an admin CMS and privacy-conscious visitor analytics. | PERN, TypeScript, Prisma |
 
-🔥 Contribution Streak
+Explore my projects and engineering work on [my portfolio](https://portfolio-1-ma7h.onrender.com).
 
-<p align="center">
-<img src="https://streak-stats.demolab.com/?user=gaganpandey0&theme=dark&hide_border=true&background=0D1117&ring=39D353&fire=39D353&currStreakLabel=39D353" width="70%" alt="GitHub contribution streak" />
-</p>
+## Learning & interests
 
-🐍 Contribution Graph
+System design · Advanced .NET · Data structures and algorithms · Software architecture · Cloud engineering · DevOps automation
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/gaganpandey0/gaganpandey0/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake" />
-</p>
+## Certifications & achievements
 
-🎯 Current Focus
-🚀 Building full-stack applications using Angular and .NET.
-🔧 Developing scalable RESTful APIs.
-🗄️ Improving SQL queries and database optimization.
-🏗️ Learning software architecture and design patterns.
-🤖 Exploring AI integration in full-stack applications.
-✨ Writing maintainable code and following industry best practices.
-🤝 Let's Connect
+- Cisco Networking Academy — Cyber Threat Management (2024)
+- Cisco Networking Academy — Introduction to Cybersecurity (2024)
+- LeetCode — 50 Days and 100 Days badges
+- KRIYETA 4.0 — Hackathon participant
 
-<p align="center">
-<a href="https://github.com/gaganpandey0">
-<img src="https://img.shields.io/badge/GitHub-Visit%20My%20Profile-181717?style=for-the-badge&logo=github&logoColor=39D353" alt="Visit my GitHub profile" />
-</a>
-</p>
+---
 
-<h3 align="center">⚡ CODE | BUILD | LEARN | REPEAT ⚡</h3>
+<div align="center">
 
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:14532D,100:39D353&height=120&section=footer" width="100%" alt="Neon green footer decoration" />
-</p>
+**Build. Optimize. Automate. Learn.**
+
+[Website](https://portfolio-1-ma7h.onrender.com) · [GitHub](https://github.com/gaganpandey0) · [LinkedIn](https://www.linkedin.com/in/gaganpandey/)
+
+</div>
