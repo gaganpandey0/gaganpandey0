@@ -21,7 +21,7 @@ I enjoy building software that solves real problems — from optimizing database
 var gagan = new
 {
     Role = "Junior Software Engineer",
-    Focus = new[] { "Backend", "Full Stack", "DevOps" },
+    Focus = new[] { "Backend", "Full Stack" },
     Education = "B.Tech in Information Technology",
     Interests = new[] { "System Design", "Architecture", "Automation" },
     Philosophy = "Build. Optimize. Automate. Learn."
@@ -59,7 +59,7 @@ var gagan = new
 
 **Cloud, DevOps & tools**
 
-<img src="https://skillicons.dev/icons?i=aws,azure,docker,git,github,githubactions,linux,postman&perline=8" alt="AWS, Azure, Docker, Git, GitHub, GitHub Actions, Linux, Postman" />
+<img src="https://skillicons.dev/icons?i=git,github,postman&perline=3" alt="Git, GitHub, Postman" />
 
 </div>
 
@@ -126,7 +126,7 @@ Managed repositories, developer access, migrations, CI/CD workflows and code qua
 
 | Project | What it solves |
 | --- | --- |
-| **Happy Home Rental Service** · `MERN` | Brokerage operations, property matchmaking, leads, visits and commissions. |
+| **Happy Home Rental Service** · `PERN` | Brokerage operations, property matchmaking, leads, visits and commissions. |
 | **EduVed** · `MERN` | Educational resources with Google Drive, Razorpay and Socket.IO integrations. |
 | **Attendify** · `MERN` | Attendance management with JWT authentication and Excel exports. |
 | **GP Studio** · `PERN` | Dynamic developer portfolio with an admin CMS and privacy-conscious analytics. |
@@ -142,16 +142,15 @@ Managed repositories, developer access, migrations, CI/CD workflows and code qua
   <img src="https://github-readme-stats.vercel.app/api?username=gaganpandey0&amp;show_icons=true&amp;hide_border=true&amp;theme=default&amp;icon_color=275C40&amp;title_color=275C40" alt="GitHub public activity statistics" />
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=gaganpandey0&amp;theme=github-dark&amp;hide_border=true&amp;line=79B98D&amp;point=79B98D" />
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=gaganpandey0&amp;bg_color=ffffff&amp;color=275C40&amp;line=275C40&amp;point=43865E&amp;hide_border=true" alt="GitHub contribution activity graph" />
-</picture>
+[![View contribution activity](https://img.shields.io/badge/View_GitHub_contributions-275C40?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gaganpandey0#year-list)
+
+[View my contribution calendar and activity on GitHub](https://github.com/gaganpandey0)
 
 </div>
 
 ## Beyond the code
 
-**Exploring:** System design · Advanced .NET · Software architecture · Cloud engineering · DevOps automation
+**Exploring:** System design · Advanced .NET · Software architecture · Cloud engineering
 
 <details>
 <summary><b>Education, certifications & achievements</b></summary>
